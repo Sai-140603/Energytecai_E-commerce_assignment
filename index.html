@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Categories Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2 class="logo">fastcart</h2>
+        <ul class="menu">
+            <li>Dashboard</li>
+            <li>Orders</li>
+            <li>Products</li>
+            <li class="active">Categories</li>
+            <li>Customers</li>
+            <li>Reports</li>
+            <li>Coupons</li>
+            <li>Inbox</li>
+        </ul>
+    </aside>
+
+    <main class="main">
+
+        <nav class="navbar">
+            <input type="text" placeholder="Search categories...">
+            <div class="user-box">
+                <button class="login-btn" onclick="openLogin()" id="loginBtn">Login</button>
+            </div>
+        </nav>
+
+        <div class="page-header">
+            <h2>Categories</h2>
+            <button>+ Add Category</button>
+        </div>
+
+        <section class="cards">
+
+            <div class="card">
+                <img class="top_img" src="static/images/mens_shirts/mens1.jpeg">
+                <h3>Men Clothes</h3>
+            </div>
+
+            <div class="card">
+                <img class="top_img" src="static/images/womens_clothes/womens1.jpeg">
+                <h3>Women Clothes</h3>
+            </div>
+
+            <div class="card">
+                <img class="top_img" src="static/images/accessories/accessories1.webp">
+                <h3>Accessories</h3>
+            </div>
+
+            <div class="card">
+                <img class="top_img" src="static/images/cotton_clothes/cotton1.jpeg">
+                <h3>Cotton Clothes</h3>
+            </div>
+
+            <div class="card">
+                <img class="top_img" src="static/images/summer_clothes/summer1.jpeg">
+                <h3>Summer Clothes</h3>
+            </div>
+
+            <div class="card">
+                <img class="top_img" src="static/images/wedding_clothes/wedding1.jpeg">
+                <h3>Wedding Clothes</h3>
+            </div>
+
+            <div class="card">
+                <img class="top_img" src="static/images/hats/hats1.jpeg">
+                <h3>Hats</h3>
+            </div>
+
+        </section>
+
+    </main>
+    
+</div>
+
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeBtn">&times;</span>
+
+        <h2>Login</h2>
+
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button>Login</button>
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
